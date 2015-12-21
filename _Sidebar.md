@@ -3,5 +3,8 @@
 
 **Edit XML file**
 * Introduction
-* Images
-* XML structure
+* Structure
+** header
+** image
+** spawn
+** animation
