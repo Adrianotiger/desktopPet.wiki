@@ -1,0 +1,1 @@
+What this XML is, what you must know and what you can do.
