@@ -28,25 +28,25 @@ It follows the W3C standards schematics from 2001 and is always **http://www.w3.
 Namespace is **http://esheep.petrucci.ch/** and the location is on github:
 **https://raw.githubusercontent.com/Adrianotiger/desktopPet/master/Resources/animations.xsd**
 
-### header ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+### &lt;header&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 1_
 
 Animation description (Author, Info, Icon).
 This element is described in the [header](https://github.com/Adrianotiger/desktopPet/wiki/XML%5Cheader) page.
 
-### image ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+### &lt;image&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 1_
 
 Animation image, an image with all possible positions and description of the image.
 This element is described in the [image](https://github.com/Adrianotiger/desktopPet/wiki/XML%5Cimage) page.
 
-### spawn ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+### &lt;spawn&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 100_
 
 Spawn description, where the animation should begin (start location of the animation).
 This element is described in the [spawn](https://github.com/Adrianotiger/desktopPet/wiki/XML%5Cspawn) page.
 
-### animation ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+### &lt;animation&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: unlimited_
 
 Animation description, how the image should move on the screen.
