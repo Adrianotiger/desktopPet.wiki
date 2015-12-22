@@ -11,10 +11,15 @@ screenW-50*random-imageW
 Defined strings will be replaced with a number.
 
 Here a list of possible strings, you can use:
-* **screenW** size - WIDTH - of the current user screen
-* **screenH** size - HEIGHT - of the current user screen
-* **areaW** size - WIDTH - of the current desktop. Normally this value is equal to screenW.
-* **areaH** size - HEIGHT - of the current desktop. ==> screen height - taskbar height = working area
-* **imageW** size - WIDTH - of the animation
-* **imageH** size - HEIGHT - of the animation
-* **random** an integer, random value, from 0 (inclusive) to 100 (exclusive).
+
+string | dimension | description
+--- | --- | ---
+*screenW* | screen width | width of the current user screen
+*screenH* | screen height | height of the current user screen
+*areaW* | area width | width of the current desktop. Normally this value is equal to screenW.
+*areaH* | area height | height of the current desktop. ==> screen height - taskbar height = working area
+*imageW* | image width | width of the animation
+*imageH* | image height | height of the animation
+*random* | 0 to 99 | an integer, random value, from 0 (inclusive) to 100 (exclusive).
+
+
