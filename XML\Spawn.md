@@ -36,7 +36,7 @@ _Max occurs: 1_
 _Type: String_
 
 X-position of the upper/left corner of your image at beginning.
-Open defined [strings for coordinates](../XML%5CCoordinate) to see what you can insert.
+Open defined [strings for coordinates](XML%5CCoordinate) to see what you can insert.
 
 ### &lt;y&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 1_
@@ -44,7 +44,7 @@ _Max occurs: 1_
 _Type: String_
 
 Y-position of the upper/left corner of your image at beginning.
-Open defined [strings for coordinates](../XML%5CCoordinate) to see what you can insert.
+Open defined [strings for coordinates](XML%5CCoordinate) to see what you can insert.
 
 ### &lt;next&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 1_
