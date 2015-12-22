@@ -86,6 +86,52 @@ Start values for the animation: frame move values. This element has always 3 chi
 
 > Time between frame moves (timeout to next step). Don't be too fast... Don't use 100% of the CPU for this application! Select a value of at least 50, best value is from 100 to 150. Open defined [strings for coordinates](../XML%5CCoordinate) if you want insert dynamic values.
 
+### &lt;end&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+_Max occurs: 1_
+
+_Type: Element_
+
+End values for the animation: frame move values. This element has the same children as the **&lt;start&gt** element. If you set a start value of `5` and an end value of `10`, it means that the entire sequence described in this animation is stepped up from 5 to 10. The first frame will move right 5px at beginnings and 10px with the last move.
+
+### &lt;sequence&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+_Max occurs: 1_
+
+_Type: Element_
+
+The sequence of the animation. Let see this sample:
+
+<img src='http://esheep.petrucci.ch/Images/sheep2x2.png'>
+
+It is a 2x2 image frames and images are indexed as fallows: 0 (upper left), 1 (upper right), 2 (bottom left), 3 (bottom right) - from top left to bottom right.
+
+So if you want a walking sheep, you have to use only 2 frames: frame 0 and frame 1. What you can do is to add 100 frames (0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,...) but this is not a nice solution. The best way is to add only 2 frames: 0 and 1, and repeat them 50 times. After the sequence of animation is over another animation will be executed.
+
+This element has 2 attributes and a lot of childs:
+
+> ### repeat ![attribute](http://esheep.petrucci.ch/Images/attribute.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+> _Type: String_
+
+> How many times the frames should be repeated. 0 means it doesn't repeat. Open defined [strings for coordinates](../XML%5CCoordinate) if you want insert dynamic values.
+
+> ### repeatfrom ![attribute](http://esheep.petrucci.ch/Images/attribute.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+> _Type: Number_
+
+> If you have a lot of frames, you can choose to repeat only a part of them (initial movement + loop for example). Leave this value to 0, if you don't want repeat from any frame but you want repeat all frames.
+
+> ### &lt;frame&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+> _Max occurs: ∞_
+
+> _Type: Number_
+
+> Index of the frame on your image. Every frame is played at least 1 time. At the end, if repeat is 0, the next animation is loaded. If, for example, repeat is 5, all frames are played 5 times. With 2 frames it means 10 frames. The interval from start and end element, represent the initial value and end value of all 10 frames, not only a single sequence.
+
+
+> ### &lt;next&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![optional](http://esheep.petrucci.ch/Images/optional.png)
+> _Max occurs: 100_
+
+> _Type: Element_
+
+> This element is complex and used also on other elements (border, gravity), so refer to this page to know more about it: [next element](../XML%5CNext). The Next element give the next possible animation. If the next element is not present, the pet will disappear from the screen and a new pet will be "created" using the spawn element.
 
 
 
