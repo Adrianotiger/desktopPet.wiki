@@ -38,7 +38,7 @@ _Max occurs: 1_
 
 _Type: String_
 
-Version of the animation. Once the animation is ready to use Worldwide, you can upload it to the webpage (http://esheep.petrucci.ch).
+Version of the animation. Once the animation is ready to be used Worldwide, you can upload it to the webpage (http://esheep.petrucci.ch).
 
 
 ### &lt;info&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
