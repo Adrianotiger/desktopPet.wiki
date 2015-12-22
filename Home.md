@@ -6,4 +6,4 @@ It shows a walking sheep ![sheep](https://github.com/Adrianotiger/desktopPet/blo
 Open the [Help page](../Help) to see what you can do and how.
 
 # Want to create a new animation?
-If you want create your own pet, give a look to this [reference page](../XML%5CStructure) and you will be able to share your own animation.
+If you want create your own pet, give a look to this [reference page](XML%5CStructure) and you will be able to share your own animation.
