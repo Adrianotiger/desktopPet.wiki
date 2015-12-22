@@ -14,12 +14,12 @@ Here a list of possible strings, you can use:
 
 string | dimension | description
 --- | --- | ---
-*screenW* | screen width | width of the current user screen
-*screenH* | screen height | height of the current user screen
-*areaW* | area width | width of the current desktop. Normally this value is equal to screenW.
-*areaH* | area height | height of the current desktop. ==> screen height - taskbar height = working area
-*imageW* | image width | width of the animation
-*imageH* | image height | height of the animation
-*random* | 0 to 99 | an integer, random value, from 0 (inclusive) to 100 (exclusive).
+**screenW** | `screen width` | width of the current user screen
+**screenH** | `screen height` | height of the current user screen
+**areaW** | `area width` | width of the current desktop. Normally this value is equal to screenW.
+**areaH** | `area height` | height of the current desktop. ==> screen height - taskbar height = working area
+**imageW** | `image width` | width of the animation
+**imageH** | `image height` | height of the animation
+**random** | `0 to 99` | an integer, random value, from 0 (inclusive) to 100 (exclusive).
 
 
