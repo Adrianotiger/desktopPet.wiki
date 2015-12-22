@@ -5,12 +5,12 @@
 
 <h3>Edit XML file</h3>
 <ul>
-<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CIntroduction" target="_top">Introduction</a>
-<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CStructure" target="_top">Structure</a>
+<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CIntroduction" target="_self">Introduction</a>
+<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CStructure" target="_self">Structure</a>
 <ul>
-<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CHeader" target="_top">header</a>
-<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CImage" target="_top">image</a>
-<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CSpawn" target="_top">spawn</a>
-<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CAnimation" target="_top">animation</a>
+<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CHeader" target="_self">header</a>
+<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CImage" target="_self">image</a>
+<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CSpawn" target="_self">spawn</a>
+<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CAnimation" target="_self">animation</a>
 </ul>
 </ul>
