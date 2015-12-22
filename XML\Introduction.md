@@ -73,6 +73,7 @@ This is one of the simpliest animation you can write:<br />
       <next probability="100">1</next>
     </border>
   </animation>
-</animations> ```
+</animations> 
+```
 
 Details about this schema and how to create your own xml, are described [here](https://github.com/Adrianotiger/desktopPet/wiki/XML%5CStructure).
