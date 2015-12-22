@@ -70,21 +70,21 @@ Start values for the animation: frame move values. This element has always 3 chi
 
 > _Type: String_
 
-> Single frame move in the X-axis (horizontal movement for each step). 0 means it doesn't move on this axis. Open defined [strings for coordinates](../XML%5CCoordinate) if you want insert dynamic values.
+> Single frame move in the X-axis (horizontal movement for each step). 0 means it doesn't move on this axis. Open defined [strings for coordinates](XML%5CCoordinate) if you want insert dynamic values.
 
 > ### &lt;y&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 > _Max occurs: 1_
 
 > _Type: String_
 
-> Single frame move in the Y-axis (vertical movement for each step). 0 means it doesn't move on this axis. Open defined [strings for coordinates](../XML%5CCoordinate) if you want insert dynamic values.
+> Single frame move in the Y-axis (vertical movement for each step). 0 means it doesn't move on this axis. Open defined [strings for coordinates](XML%5CCoordinate) if you want insert dynamic values.
 
 > ### &lt;interval&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 > _Max occurs: 1_
 
 > _Type: String_
 
-> Time between frame moves (timeout to next step). Don't be too fast... Don't use 100% of the CPU for this application! Select a value of at least 50, best value is from 100 to 150. Open defined [strings for coordinates](../XML%5CCoordinate) if you want insert dynamic values.
+> Time between frame moves (timeout to next step). Don't be too fast... Don't use 100% of the CPU for this application! Select a value of at least 50, best value is from 100 to 150. Open defined [strings for coordinates](XML%5CCoordinate) if you want insert dynamic values.
 
 ### &lt;end&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 1_
@@ -111,7 +111,7 @@ This element has 2 attributes and a lot of childs:
 > ### repeat ![attribute](http://esheep.petrucci.ch/Images/attribute.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 > _Type: String_
 
-> How many times the frames should be repeated. 0 means it doesn't repeat. Open defined [strings for coordinates](../XML%5CCoordinate) if you want insert dynamic values.
+> How many times the frames should be repeated. 0 means it doesn't repeat. Open defined [strings for coordinates](XML%5CCoordinate) if you want insert dynamic values.
 
 > ### repeatfrom ![attribute](http://esheep.petrucci.ch/Images/attribute.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 > _Type: Number_
@@ -131,7 +131,7 @@ This element has 2 attributes and a lot of childs:
 
 > _Type: Element_
 
-> This element is complex and used also on other elements (border, gravity), so refer to this page to know more about it: [next element](../XML%5CNext). The Next element give the next possible animation. If the next element is not present, the pet will disappear from the screen and a new pet will be "created" using the spawn element.
+> This element is complex and used also on other elements (border, gravity), so refer to this page to know more about it: [next element](XML%5CNext). The Next element give the next possible animation. If the next element is not present, the pet will disappear from the screen and a new pet will be "created" using the spawn element.
 
 
 
