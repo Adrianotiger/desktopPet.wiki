@@ -133,5 +133,15 @@ This element has 2 attributes and a lot of childs:
 
 > This element is complex and used also on other elements (border, gravity), so refer to this page to know more about it: [next element](XML%5CNext). The Next element give the next possible animation. If the next element is not present, the pet will disappear from the screen and a new pet will be "created" using the spawn element.
 
+### &lt;border&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![optional](http://esheep.petrucci.ch/Images/optional.png)
+_Max occurs: 1_
+
+_Type: Element_
+
+If set, windows and screen borders will be detected. Currently only the top of the windows are detected. Maybe in future also the side borders and bottom border of each window will be detected (version 2?).
+
+<img src='http://esheep.petrucci.ch/Images/sheep2x2.png'>
+
+It is a 2x2 image frames and images are indexed as fallows: 0 (upper left), 1 (upper right), 2 (bottom left), 3 (bottom right) - from top left to bottom right.
 
 
