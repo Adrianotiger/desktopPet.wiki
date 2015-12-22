@@ -60,7 +60,7 @@ The image is a base64 encoded string, use this tool: [image to base64](http://es
 
 (*) Transparency is allowed, but only with 100% or 0%! If you add a 50% alpha, the pixels will be replaced by the window background color. This, because C# doesn't allow half transparency on the windows-form.
 
-### &lt;icon&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png )
+### &lt;icon&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 1_
 _Type: String/CDATA_
 
