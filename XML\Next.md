@@ -6,8 +6,7 @@ Example:
 ```xml
 <next 
     probability="10" 
-    onlytaskbar="true"
-    onlywindow="true">
+    only="window">
     7
 </next>
 ```
