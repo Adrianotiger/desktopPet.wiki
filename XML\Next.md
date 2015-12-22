@@ -36,7 +36,7 @@ Here the possible options to set:
 
 
 
-### &lt;#text&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![optional](http://esheep.petrucci.ch/Images/optional.png)
+### &lt;#text&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 1_
 
 _Type: Number_
