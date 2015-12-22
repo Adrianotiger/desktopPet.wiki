@@ -67,7 +67,7 @@ This is one of the simpliest animation you can write:<br />
     <sequence repeat="20" repeatfrom="0">
       <frame>0</frame>
       <frame>0</frame>
-      <next probability="100" onlytaskbar="true">1</next>
+      <next probability="100" onlytaskbar="true">2</next>
     </sequence>
     <border>
       <next probability="100">1</next>
