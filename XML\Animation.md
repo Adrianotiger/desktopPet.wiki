@@ -35,7 +35,7 @@ Example:
 ```
 
 # animation element
-Is the child of the [root](https://github.com/Adrianotiger/desktopPet/wiki/XML%5CStructure) of the XML document.
+Is the child of the [root](XML%5CStructure) of the XML document.
 
 ### id ![attribute](http://esheep.petrucci.ch/Images/attribute.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Type: Number_
