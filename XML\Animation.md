@@ -125,7 +125,6 @@ This element has 2 attributes and a lot of childs:
 
 > Index of the frame on your image. Every frame is played at least 1 time. At the end, if repeat is 0, the next animation is loaded. If, for example, repeat is 5, all frames are played 5 times. With 2 frames it means 10 frames. The interval from start and end element, represent the initial value and end value of all 10 frames, not only a single sequence.
 
-
 > ### &lt;next&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![optional](http://esheep.petrucci.ch/Images/optional.png)
 > _Max occurs: 100_
 
@@ -140,8 +139,39 @@ _Type: Element_
 
 If set, windows and screen borders will be detected. Currently only the top of the windows are detected. Maybe in future also the side borders and bottom border of each window will be detected (version 2?).
 
-<img src='http://esheep.petrucci.ch/Images/sheep2x2.png'>
+Detected borders:
 
-It is a 2x2 image frames and images are indexed as fallows: 0 (upper left), 1 (upper right), 2 (bottom left), 3 (bottom right) - from top left to bottom right.
+<img src='http://esheep.petrucci.ch/Images/borders.png'>
+
+If the image is moving to a border: left, right, top, taskbar or window (not bottom and not side borders of window), one of the animation described in next elements of this border-element is executed. 
+
+This element has only a type of children:
+
+> ### &lt;next&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+> _Max occurs: 100_
+
+> _Type: Element_
+
+> This element is complex and used also on other elements (sequence, gravity), so refer to this page to know more about it: [next element](XML%5CNext). The next-element give the next possible animation. If the next element is not present, the pet will disappear from the screen and a new pet will be "created" using the spawn element.
+
+### &lt;gravity&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![optional](http://esheep.petrucci.ch/Images/optional.png)
+_Max occurs: 1_
+
+_Type: Element_
+
+If set and the pet is currently on a window, (only) the window border is continuously detected. If the window is covered by another one or if you move up/down the window, the pet will be animated with another animation, described in the next-element.
+
+Detected borders:
+
+<img src='http://esheep.petrucci.ch/Images/borders.png'>
+
+This element has only a type of children:
+
+> ### &lt;next&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+> _Max occurs: 100_
+
+> _Type: Element_
+
+> This element is complex and used also on other elements (sequence, border), so refer to this page to know more about it: [next element](XML%5CNext). The next-element give the next possible animation. If the next element is not present, the pet will disappear from the screen and a new pet will be "created" using the spawn element.
 
 
