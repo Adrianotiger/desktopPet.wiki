@@ -51,7 +51,7 @@ _Type: String_
 
 Name of the animation. This is used only for debug purposes to see what kind of animation was executed.
 
-**2 animation-strings are predefined:**
+**those animation-strings are predefined:**
 
 |string|description|
 |---|---|
