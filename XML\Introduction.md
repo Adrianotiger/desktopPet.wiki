@@ -4,6 +4,10 @@ Images, movements and behaviours are described here. This allows everyone to dev
 
 Maybe in future, the extension could be ".pet", so that the application can load automatically this kind of file. At the moment you can drop this xml to your home if you want to load it. Or select one of the animation stored on the webpage.
 
+To edit your XML file, you can use this free tool from Microsoft:
+
+[XML Notepad](https://xmlnotepad.codeplex.com/)
+
 ## Begin with your own animation!
 This is one of the simpliest animation you can write:<br />
 ```xml
