@@ -51,8 +51,8 @@ This is one of the simpliest animation you can write:<br />
       <next probability="100">2</next>
     </border>
   </animation>
-  <animation id="1">
-    <name>goright</name>
+  <animation id="2">
+    <name>goleft</name>
     <start>
       <x>-5</x>
       <y>0</y>
