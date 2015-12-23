@@ -57,6 +57,7 @@ Name of the animation. This is used only for debug purposes to see what kind of 
 |---|---|
 |`fall`| if you use this name on your animation, the pet will use automatically this animation if a gravity-loss is detected.
 |`drag`| if you use this name on your animation, the pet will use automatically this animation if you pick it up with the mouse.
+|`kill`| if you use this name on your animation, the pet will use a last animation (not more than 1 second) before it will be closed.
 
 ### &lt;start&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 1_
@@ -131,6 +132,18 @@ This element has 2 attributes and a lot of childs:
 > _Type: Element_
 
 > This element is complex and used also on other elements (border, gravity), so refer to this page to know more about it: [next element](XML%5CNext). The Next element give the next possible animation. If the next element is not present, the pet will disappear from the screen and a new pet will be "created" using the spawn element.
+
+> ### &lt;action&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![optional](http://esheep.petrucci.ch/Images/optional.png)
+> _Max occurs: 1_
+
+> _Type: Element_
+
+> All images on your animation have only 1 direction (left to right or right to left). If your pet arrive to the other side of the screen, you can for example flip all images, so you don't need to draw every frame twice. The action element can have one of the fallowing values:
+
+>|string|description|
+>|---|---|
+>|`flip`| flip all images (moving from left to right, for example). Also the x values of each animation will be flipped so, that a value of 5 become -5.
+
 
 ### &lt;border&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![optional](http://esheep.petrucci.ch/Images/optional.png)
 _Max occurs: 1_
