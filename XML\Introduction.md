@@ -27,7 +27,7 @@ This is one of the simpliest animation you can write:<br />
   </image>
   <spawn probability="100" id="1">
     <x>-imageW-10</x>
-    <y>(100*(areaH-imageH))/random</y>
+    <y>(random*(areaH-imageH))/100</y>
     <next probability="100">1</next>
   </spawn>
   <animation id="1">
