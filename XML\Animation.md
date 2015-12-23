@@ -58,6 +58,7 @@ Name of the animation. This is used only for debug purposes to see what kind of 
 |`fall`| if you use this name on your animation, the pet will use automatically this animation if a gravity-loss is detected.
 |`drag`| if you use this name on your animation, the pet will use automatically this animation if you pick it up with the mouse.
 |`kill`| if you use this name on your animation, the pet will use a last animation (not more than 1 second) before it will be closed.
+|`sync`| if you use this name on your animation, all pets will be synchronized when the user press "Ignore" on the about box.
 
 ### &lt;start&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 1_
