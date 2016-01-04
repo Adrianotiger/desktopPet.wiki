@@ -10,7 +10,6 @@ Example:
 <spawn probability="100" id="1">
     <x>screenW+10</x>
     <y>areaH-imageH</y>
-    <direction>left</direction>
     <next probability="100">1</next>
 </spawn>
 ```
