@@ -62,6 +62,7 @@ _Type: String/CDATA_
 
 The icon for your application. This is an icon used to show the application image with "ALT-TAB" or in the taskbar. Must be a .ico windows file.
 The image is a base64 encoded string, use this tool: [image to base64](http://esheep.petrucci.ch/?p=tools&s=base64) to generate the string from your ICO image.
+Use this tool: [png to ico](http://esheep.petrucci.ch/?p=tools&s=icon) to convert a PNG to an icon.
 
 
 
