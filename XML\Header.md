@@ -5,6 +5,7 @@ Example:
 <header>
     <author>Adriano</author>
     <title>sheep</title>
+    <petname>sheep</petname>
     <version>1.0</version>
     <info>Info about this animation and maybe a link to the author webpage.</info>
     <application>1</application>
@@ -31,6 +32,12 @@ _Type: String_
 
 Title of the animation, can be a simple title or the name of your pet. This text is used also on the webpage to list up the animation.
 
+### &lt;petname&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+_Max occurs: 1_
+
+_Type: String_
+
+Name of your pet (max 16 chars). This text is used on the contextmenu.
 
 ### &lt;version&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 1_
