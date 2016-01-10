@@ -17,6 +17,7 @@ This is one of the simpliest animation you can write:<br />
   <header>
     <author>Adriano</author>
     <title>ball</title>
+    <petname>Ball</petname>
     <version>1.0</version>
     <info>Simple ball, bouncing from left to right on the screen</info>
     <application>1</application>
