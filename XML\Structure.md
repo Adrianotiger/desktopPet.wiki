@@ -41,12 +41,10 @@ Animation image, an image with all possible positions and description of the ima
 This element is described in the [image](XML%5Cimage) page.
 
 ### &lt;spawns&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
-_Max occurs: 100_
 
 Spawns description, where the animation should begin (start location of the animation). Contains a list of spawns described in the [spawn](XML%5Cspawn) page.
 
 ### &lt;animations&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
-_Max occurs: unlimited_
 
 Animations description, how the image should move on the screen. Contains a list of animations described in the [animation](XML%5CAnimation) page.
 
