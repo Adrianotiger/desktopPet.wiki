@@ -40,18 +40,19 @@ _Max occurs: 1_
 Animation image, an image with all possible positions and description of the image.
 This element is described in the [image](XML%5Cimage) page.
 
-### &lt;spawn&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+### &lt;spawns&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: 100_
 
-Spawn description, where the animation should begin (start location of the animation).
-This element is described in the [spawn](XML%5Cspawn) page.
+Spawns description, where the animation should begin (start location of the animation). Contains a list of spawns described in the [spawn](XML%5Cspawn) page.
 
-### &lt;animation&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+### &lt;animations&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
 _Max occurs: unlimited_
 
-Animation description, how the image should move on the screen.
-This element is described in the [animation](XML%5CAnimation) page.
+Animations description, how the image should move on the screen. Contains a list of animations described in the [animation](XML%5CAnimation) page.
 
+### &lt;childs&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
+
+Childs description, how the image should move on the screen. Contains a list of animation childs described in the [child](XML%5CChild) page.
 
 
 
