@@ -28,53 +28,59 @@ This is one of the simpliest animation you can write:<br />
     <png><![CDATA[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]]></png>
     <transparency>Magenta</transparency>
   </image>
-  <spawn probability="100" id="1">
-    <x>-imageW-10</x>
-    <y>(random*(areaH-imageH))/100</y>
-    <next probability="100">1</next>
-  </spawn>
-  <animation id="1">
-    <name>goright</name>
-    <start>
-      <x>5</x>
-      <y>0</y>
-      <interval>50</interval>
-    </start>
-    <end>
-      <x>6</x>
-      <y>0</y>
-      <interval>50</interval>
-    </end>
-    <sequence repeat="20" repeatfrom="0">
-      <frame>0</frame>
-      <frame>0</frame>
+  <spawns>
+    <spawn probability="100" id="1">
+      <x>-imageW-10</x>
+      <y>(random*(areaH-imageH))/100</y>
       <next probability="100">1</next>
-    </sequence>
-    <border>
-      <next probability="100" only="vertical">2</next>
-    </border>
-  </animation>
-  <animation id="2">
-    <name>goleft</name>
-    <start>
-      <x>-5</x>
-      <y>0</y>
-      <interval>50</interval>
-    </start>
-    <end>
-      <x>-6</x>
-      <y>0</y>
-      <interval>50</interval>
-    </end>
-    <sequence repeat="20" repeatfrom="0">
-      <frame>0</frame>
-      <frame>0</frame>
-      <next probability="100">2</next>
-    </sequence>
-    <border>
-      <next probability="100" only="vertical">1</next>
-    </border>
-  </animation>
+    </spawn>
+  </spawns>
+  <animations>
+    <animation id="1">
+      <name>goright</name>
+      <start>
+        <x>5</x>
+        <y>0</y>
+        <interval>50</interval>
+      </start>
+      <end>
+        <x>6</x>
+        <y>0</y>
+        <interval>50</interval>
+      </end>
+      <sequence repeat="20" repeatfrom="0">
+        <frame>0</frame>
+        <frame>0</frame>
+        <next probability="100">1</next>
+      </sequence>
+      <border>
+        <next probability="100" only="vertical">2</next>
+      </border>
+    </animation>
+    <animation id="2">
+      <name>goleft</name>
+      <start>
+        <x>-5</x>
+        <y>0</y>
+        <interval>50</interval>
+      </start>
+      <end>
+        <x>-6</x>
+        <y>0</y>
+        <interval>50</interval>
+      </end>
+      <sequence repeat="20" repeatfrom="0">
+        <frame>0</frame>
+        <frame>0</frame>
+        <next probability="100">2</next>
+      </sequence>
+      <border>
+        <next probability="100" only="vertical">1</next>
+      </border>
+    </animation>
+  </animations>
+  <childs>
+  </childs>
 </animations> 
 ```
 
