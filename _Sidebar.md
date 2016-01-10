@@ -10,7 +10,8 @@
 <ul>
 <li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CHeader" target="_self">header</a>
 <li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CImage" target="_self">image</a>
-<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CSpawn" target="_self">spawn</a>
-<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CAnimation" target="_self">animation</a>
+<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CSpawn" target="_self">spawns</a>
+<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CAnimation" target="_self">animations</a>
+<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/XML%5CChild" target="_self">childs</a>
 </ul>
 </ul>
