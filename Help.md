@@ -1,9 +1,7 @@
 ## How this application works:
-Once you started the application, you will see a mountain in the bottom right of your screen.
+Once you started the application, you will see a sheep walking on the screen and a tray icon.
 
-Together, you will see also a sheep walking in or falling down in the screen.
-
-That's all, now continue your work and the sheep will not annoying you ;)
+That's all, now continue your work and the sheep will not annoying you (too much) ;)
 
 ## Sheep interaction
 
@@ -12,11 +10,13 @@ So you will be able to move your pet around the screen. The pet will detect wind
 
 The **sheep behaviour** is different if she is walking on the taskbar or on a window!
 
-## Mountain interaction
+## Tray Icon
 
-Mountain is divided in 3 tiles:
-* Upper tile: Open info dialog box with the info about the animation and the application
-* Left side: Add another sheep to your desktop
-* Right side: Close application
+* Add new eSheep - will add another sheep to your desktop
+* Options - change pet selecting one from the uploaded ones
+* Install application - copy application to your userdata folder and add windows shortcuts in the start menu
+* About - about application and current pet
+* Remove sheep and close - ATTENTION: this will kill all your sheeps: this is not a nice action!
 
-Drag & Drop: If you created an animation, you can execute it by dragging it to the mountain. Click on the option icon to reset it or choose another animation.
+## Drag & Drop
+If you created an animation, you can execute it by dragging it to the sheep.
