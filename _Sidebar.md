@@ -1,6 +1,6 @@
 <h3>eSheep tutorial</h3>
 <ul>
-<li> Help
+<li> <a href="https://github.com/Adrianotiger/desktopPet/wiki/Help" target="_self">Help</a>
 </ul>
 
 <h3>Edit XML file</h3>
