@@ -8,6 +8,8 @@ That's all, now continue your work and the sheep will not annoying you (too much
 The sheep doesn't need interaction, you can leave she alone. But if you want move her, just pick her up with your mouse.
 So you will be able to move your pet around the screen. The pet will detect windows and will walk on it.
 
+With a **right - mouse double click**, you will kill and close a single sheep.
+
 The **sheep behaviour** is different if she is walking on the taskbar or on a window!
 
 ## Tray Icon
