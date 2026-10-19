@@ -6,7 +6,7 @@ Maybe in future, the extension could be ".pet", so that the application can load
 
 To edit your XML file, you can use this free tool from Microsoft:
 
-[XML Notepad](https://xmlnotepad.codeplex.com/)
+[XML Notepad](https://microsoft.github.io/XmlNotepad/)
 
 ## Begin with your own animation!
 This is one of the simpliest animation you can write:<br />
