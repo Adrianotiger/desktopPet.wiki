@@ -15,15 +15,15 @@ The **sheep behaviour** is different if she is walking on the taskbar or on a wi
 ## Tray Icon
 
 * Add new eSheep 
- * will add another sheep to your desktop
+  * will add another sheep to your desktop
 * Options
- * change pet selecting one from the uploaded ones
+  * change pet selecting one from the uploaded ones
 * Install application 
- * copy application to your userdata folder and add windows shortcuts in the start menu
+  * copy application to your userdata folder and add windows shortcuts in the start menu
 * About
- * about application and current pet
+  * about application and current pet
 * Remove sheep and close
- * ATTENTION: this will kill all your sheeps: this is not a nice action!
+  * ATTENTION: this will kill all your sheeps: this is not a nice action!
 
 ## Drag & Drop
 If you created an animation, you can execute it by dragging it to the sheep.
