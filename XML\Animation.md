@@ -60,6 +60,9 @@ Name of the animation. This is used only for debug purposes to see what kind of 
 |`fall`| if you use this name on your animation, the pet will use automatically this animation if a gravity-loss is detected.
 |`drag`| if you use this name on your animation, the pet will use automatically this animation if you pick it up with the mouse.
 |`kill`| if you use this name on your animation, the pet will use a last animation (not more than 1 second) before it will be closed.
+|`toss`| if you use this name on your animation, the pet will play this animation on loop after being tossed. Interval is always 30, regardless of what you put.
+|`fall soft`| if you use this name on your animation, the pet will use this animation when it hits the ground after being tossed a short distance.
+|`fall hard`| if you use this name on your animation, the pet will use this animation when it hits the ground after being tossed a far distance.
 |`sync`| if you use this name on your animation, all pets will be synchronized when the user press "Ignore" on the about box.
 
 ### &lt;start&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![required](http://esheep.petrucci.ch/Images/required.png)
@@ -130,13 +133,16 @@ _Max occurs: 1_
 
 _Type: Element_
 
-If set, windows and screen borders will be detected. Currently only the top of the windows are detected. Maybe in future also the side borders and bottom border of each window will be detected (version 2?).
+If set, windows and screen borders will be detected. Currently, the top and sides of the windows are detected, but not the bottom.
 
 Detected borders:
 
-<img src='http://esheep.petrucci.ch/Images/borders.png'>
+<img width="700" height="188" alt="Borders" src="https://github.com/user-attachments/assets/c9030a6c-33b2-4d3e-81a8-3d2a750687b7" />
+<!-- <img src='http://esheep.petrucci.ch/Images/borders.png'> -->
 
-If the image is moving to a border: left, right, top, taskbar or window (not bottom and not side borders of window), one of the animation described in next elements of this border-element is executed. 
+Pet side borders can be detected too. But since pets are windows as well, their top border is considered a window top border.
+
+If the image is moving to a border: left, right, top, taskbar, window top, window side, pet side, one of the animation described in next elements of this border-element is executed. 
 
 This element has only a type of children:
 
@@ -153,7 +159,8 @@ If set and the pet is currently on a window, (only) the window border is continu
 
 Detected borders:
 
-<img src='http://esheep.petrucci.ch/Images/borders.png'>
+<img width="700" height="188" alt="Borders" src="https://github.com/user-attachments/assets/c9030a6c-33b2-4d3e-81a8-3d2a750687b7" />
+<!-- <img src='http://esheep.petrucci.ch/Images/borders.png'> -->
 
 This element has only a type of children:
 
