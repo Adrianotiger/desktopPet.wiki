@@ -126,7 +126,7 @@ This element has 2 attributes and a lot of childs:
 > All images on your animation have only 1 direction (left to right or right to left). If your pet arrive to the other side of the screen, you can for example flip all images, so you don't need to draw every frame twice. The action element can have one of the fallowing values:
 >|string|description|
 >|---|---|
->|`flip`| flip all images (moving from left to right, for example). Also the x values of each animation will be flipped so, that a value of 5 become -5.
+>|`flip`| flip all images (moving from left to right, for example). Also the x values of each animation will be flipped so, that a value of 5 become -5. <br />_NOTE: Images only flip when the animation sequence is over, not when an animation is triggered by a border, gravity or another pet._
 
 ### &lt;border&gt; ![element](http://esheep.petrucci.ch/Images/element.png) ![optional](http://esheep.petrucci.ch/Images/optional.png)
 _Max occurs: 1_
